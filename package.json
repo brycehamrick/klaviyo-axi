@@ -1,0 +1,51 @@
+{
+  "name": "klaviyo-axi",
+  "version": "0.1.0",
+  "description": "AXI-compliant CLI for Klaviyo - profiles, lists, segments, campaigns, flows, events, metrics, templates, catalog, coupons, tags, and webhooks over the Klaviyo JSON:API at a.klaviyo.com.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Bryce Hamrick",
+  "keywords": [
+    "axi",
+    "klaviyo",
+    "cli",
+    "agent",
+    "email",
+    "marketing",
+    "ecommerce",
+    "segments",
+    "campaigns",
+    "toon"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brycehamrick/klaviyo-axi.git"
+  },
+  "bin": {
+    "klaviyo-axi": "bin/klaviyo-axi.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "dependencies": {
+    "axi-sdk-js": "^0.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.2.0"
+  }
+}
